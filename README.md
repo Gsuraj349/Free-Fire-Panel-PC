@@ -1,6 +1,7 @@
 # 🔥🎮 Free Fire PC Panel Repository 🎮🔥
 
-Welcome to the **Free Fire Panel PC** repository! This repository is your go-to source for all things related to Free Fire on PC. Whether you are looking for the latest antiban panels, injectors, hacks, or just want to enhance your Free Fire gameplay on PC, you've come to the right place.
+Welcome to the **Free App 
+Fire Panel PC** repository! This repository is your go-to source for all things related to Free Fire on PC. Whether you are looking for the latest antiban panels, injectors, hacks, or just want to enhance your Free Fire gameplay on PC, you've come to the right place.
 
 ## Repository Name
 **Free-Fire-Panel-PC**
